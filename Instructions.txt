@@ -1,0 +1,52 @@
+Create a screen3 which should be opened when the user selects "B" on screen1 and click on continue
+
+Add a home button to screen3 which can take the user back to screen1, on clicking
+
+Create a screen4 which should be opened when the user selects "C" on screen1 and click on continue
+
+	Create a dataverse table with 9 columns- ABC, DEF, GHI, JKL, MNO, PQR, STU, VWX, YZA. First 6 columns are text, 7th one is number and last 2 are date with timestamp
+
+	use dataverse web api please
+	
+screen3 should be connected to newly created dataverse table and have a form to fill last 7 table columns. It should also have "Save" button which should open a new screen5 to show the filled data. Screen5 should have buttons like "Home" to take back to screen1, a button "Go Back" which takes you back to screen3 and a button "Submit" which should store the form data into newly created dataverse table.
+
+
+screen4 should also be connected to newly created dataverse table and have a form to fill last 7 table columns. It should also have "Save" button which should open a new screen6 to show the filled data. Screen6 should have buttons like "Home" to take back to screen1, a button "Go Back" which takes you back to screen4 and a button "Submit" which should store the form data into newly created dataverse table.
+
+
+Do you think screen5 and screen6 should be combined?
+
+combine screen5 and screen6
+
+Why do we need a separate screen5 now as we already have ScreenReview?
+
+delete screen5/screen6 references and keep ScreenReview
+
+On clicking the Submit button on the ScreenReview, it should show a new screen for successful submission or error message. This screen should have a "Close" button to take back to screen1
+
+DO you think we can have a better way to show the Success/Error message to the user?
+
+implement the modal block and example formulas in powerapps_canvas_output.md
+
+We don't need ScreenResult now, right?
+
+yes, please remove ScreenResult
+
+Screenreview should store the data in dataverse table only after showing success message
+
+	Add 3 more columns to this dataverse table - "Approval Status", "Comments", "Status - Pending/WIP/Closed"
+
+On storing the data into dataverse table, the "Status" should be saved as "Pending"
+
+Create an "Admin Review" screen which should list down all the records from the dataverse table "Custom_9Columns" which has status as Pending. These records should be clickable - one at a time. On clicking any one record, it should show a modal with the record details, a comment section for admin to put comments, a button to "Reject" the request and a button to "Approve" the request.
+
+On clicking "Reject", update the "Approval Status" column in dataverse table to "Rejected", On clicking "Approve", update the "Approval Status" column in dataverse table to "Approved". In both cases, update the "Comments" column with the text in Comment section in modal.
+
+"Reject" and "Approve" button should also trigger an email to the user in case of "Reject", and the development team, in case of "Approve". Do you need to create PowerAutomate flow for this?
+
+Approval and Rejection email should go to the requester as well as abcd@gmail.com 
+
+	Please add 2 more text columns in the dataverse table, "Capability" and "Requester Email". 
+	
+Please store the selected "Capability" from the screen1 and the "Requester Email" into the Dataverse table on clicking the submit button on ScreenReview 
+	
